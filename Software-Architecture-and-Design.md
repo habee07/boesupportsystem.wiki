@@ -24,3 +24,5 @@ Our architecture is based on vaadin, a 3 tiered/layered architectural style that
  Client Widget is the java program using vaadin framework, this allows us to only have server side dependent processing and the client is just a web browser login that displays the information.
 Web Server Layer is the tomcat apache server hosting our java program. 
 Persistence Layer is the MySQL software running on the server that links up to the web server layer.
+
+![](http://masters.donntu.org/2013/fknt/riabinin/library/img/article8_pic1.png)
