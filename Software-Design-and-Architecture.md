@@ -41,6 +41,9 @@ The use-cases are initiated by the lecturers.
 
 ![](https://lh4.googleusercontent.com/4HacNskPcDSY-WdIx678uCO-mQ6WRWYYeD-EvJF1p2PsCHwaQnmudBMIZMj5cWCI7eMEpwcsDWixrhW4KZb0sFrgrKpzenbjOdad=w1366-h693)
 
+![](https://imgur.com/e6ulU47)
+
+
 
 ### **Logical View**
 The logical view of the BOE Support System is comprised of the User Interface. The User interface contains class objects for each of the students stored in the database. It also contains class objects for each user.
