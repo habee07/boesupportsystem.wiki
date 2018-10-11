@@ -40,6 +40,7 @@ The BOE Support System Use-Cases are:
 The use-cases are initiated by the lecturers.
 
 ![](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/what-is-a-use-case-diagram-in-UML/UML_use_case_example-800x707.PNG)
+![](https://www.ooportal.com/unified-modeling-language/module3/images/fourHumanActors.gif)
 
 
 ### **Logical View**
