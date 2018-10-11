@@ -39,8 +39,6 @@ The BOE Support System Use-Cases are:
 
 The use-cases are initiated by the lecturers.
 
-![](https://lh4.googleusercontent.com/4HacNskPcDSY-WdIx678uCO-mQ6WRWYYeD-EvJF1p2PsCHwaQnmudBMIZMj5cWCI7eMEpwcsDWixrhW4KZb0sFrgrKpzenbjOdad=w1366-h693)
-
 ![](https://imgur.com/e6ulU47.png)
 
 
@@ -72,4 +70,4 @@ All registered lecturers have access to the server through the WITS LAN.
 **Database:**
 The database is used to store all our student and user information.
 
-![](https://lh4.googleusercontent.com/LKWENPlBtVYHX000l5NAr2yyOXoAtnM5tIvOT-J7BSwZ6Co7uwNTOtUkzoOOaYXmjn5K-7HV6V5JOBljgPru=w1366-h693)
+![](https://imgur.com/4gn690G.png)
