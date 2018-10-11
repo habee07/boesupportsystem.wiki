@@ -39,7 +39,7 @@ The BOE Support System Use-Cases are:
 
 The use-cases are initiated by the lecturers.
 
-![](https://drive.google.com/open?id=0B50vQgMYoQ7UQ3Ric3pFYVJlQUNsaUV3N1NwNWJYeV9SV2FB)
+![](https://lh4.googleusercontent.com/4HacNskPcDSY-WdIx678uCO-mQ6WRWYYeD-EvJF1p2PsCHwaQnmudBMIZMj5cWCI7eMEpwcsDWixrhW4KZb0sFrgrKpzenbjOdad=w1366-h693)
 
 
 ### **Logical View**
