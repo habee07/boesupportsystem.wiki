@@ -68,3 +68,5 @@ All registered lecturers have access to the server through the WITS LAN.
 
 **Database:**
 The database is used to store all our student and user information.
+
+![](https://lh4.googleusercontent.com/LKWENPlBtVYHX000l5NAr2yyOXoAtnM5tIvOT-J7BSwZ6Co7uwNTOtUkzoOOaYXmjn5K-7HV6V5JOBljgPru=w1366-h693)
