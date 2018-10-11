@@ -39,7 +39,7 @@ The BOE Support System Use-Cases are:
 
 The use-cases are initiated by the lecturers.
 
-[[C:/Users/Hershil/Pictures/SD/Views/Use-Case/craig.png]]
+
 
 ### **Logical View**
 The logical view of the BOE Support System is comprised of the User Interface. The User interface contains class objects for each of the students stored in the database. It also contains class objects for each user.
