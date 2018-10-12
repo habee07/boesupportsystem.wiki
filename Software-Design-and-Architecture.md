@@ -78,6 +78,7 @@ The database is used to store all our student and user information.
 ![](https://imgur.com/Gc8bsnm.png)
 
 ### **Layered View**
+![](https://imgur.com/cZVLnCu.png)
 
 
 
