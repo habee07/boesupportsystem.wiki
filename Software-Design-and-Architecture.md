@@ -59,7 +59,7 @@ System Access: This process gives users a view of students registered in the fac
 -	Hard Filter students by courses.
 
 •	User Notes: The process allows for a user to add student specific notes to the system to aid making outcome decisions.
-![](https://imgur.com/AnjTyA1)
+![](https://imgur.com/AnjTyA1.png)
 ### **Deployment View**
 **Desktop PC:**
 Lecturers use local PC’s which are connected to the WITS LAN to create profiles on the system.
