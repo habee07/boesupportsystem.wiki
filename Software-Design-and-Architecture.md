@@ -75,4 +75,4 @@ The database is used to store all our student and user information.
 
 
 ### **Dependency View**
-![](https://imgur.com/a/vhdkuoj.png)
+![](https://imgur.com/vhdkuoj.png)
