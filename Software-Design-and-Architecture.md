@@ -80,7 +80,8 @@ The database is used to store all our student and user information.
 ### **Layered View**
 ![](https://imgur.com/cZVLnCu.png)
 
-
+### **Class View**
+![](https://imgur.com/Qublo7o.png)
 
 ### **Work Assignment View**
 Habeebullah and Naeem worked on front UI for the general UI of the system.
