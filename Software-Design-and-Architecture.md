@@ -76,3 +76,26 @@ The database is used to store all our student and user information.
 
 ### **Dependency View**
 ![](https://imgur.com/Gc8bsnm.png)
+
+### **Layered View**
+
+
+
+### **Work Assignment View**
+Habeebullah and Naeem worked on front UI for the general UI of the system.
+
+Lailaa and Ebrahim worked mainly on the database side ensuring all the tables and sql are working fine.
+
+Naeem and Craig has worked on the system and server set up as well as pdf reading.
+
+Lailaa and Ebrahim worked filtering and general notes
+Habeebullah and Naeem worked on the users and student data display as well as user specific notes.
+
+Naeem, Lailaa, Ebrahim has worked on test Integration.
+
+Habeebullah worked on the basic models of the system.
+
+Naeem , Habeebullah has worked on the backend connection of the front end with the database/server.
+
+
+
