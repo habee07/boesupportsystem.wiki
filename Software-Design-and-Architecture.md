@@ -21,6 +21,10 @@ Our system follows the _**three-tier architectural style**_: presentation tier, 
 
 •	Data Tier: in charge of storing the data (databases). 
 
+
+**General Basic Vaadin Layered Architechture**
+![](png)
+
 ### **Use – Case View**
 
 The BOE Support System Use-Cases are:
@@ -60,7 +64,18 @@ System Access: This process gives users a view of students registered in the fac
 
 •	User Notes: The process allows for a user to add student specific notes to the system to aid making outcome decisions.
 ![](https://imgur.com/AnjTyA1.png)
-### **Deployment View**
+
+**Sequence/Communication/Activity Diagram**
+![]()
+
+
+### **Implementation/Development View**
+**UML Component Diagram**
+![]()
+
+
+
+### **Deployment/Physical View**
 **Desktop PC:**
 Lecturers use local PC’s which are connected to the WITS LAN to create profiles on the system.
 
@@ -70,12 +85,10 @@ All registered lecturers have access to the server through the WITS LAN.
 **Database:**
 The database is used to store all our student and user information.
 
-![](https://imgur.com/4gn690G.png)
+**UML Deployment Diagram**
+![]()
 
 
-
-### **Dependency View**
-![](https://imgur.com/Gc8bsnm.png)
 
 ### **Layered View**
 ![](https://imgur.com/cZVLnCu.png)
