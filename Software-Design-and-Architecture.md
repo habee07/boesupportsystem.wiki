@@ -23,7 +23,7 @@ Our system follows the _**three-tier architectural style**_: presentation tier, 
 
 
 **General Basic Vaadin Layered Architechture**
-![](png)
+![](https://imgur.com/98NEXdw.png)
 
 ### **Use – Case View**
 
@@ -107,6 +107,9 @@ All registered lecturers have access to the server through the WITS LAN.
 **Database:**
 The database is used to store all our student and user information.
 
+
+**Vaadin Sessions**
+![](https://imgur.com/AddGp5Q.png)
 **UML Deployment Diagram**
 ![]()
 
