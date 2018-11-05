@@ -48,11 +48,23 @@ The use-cases are initiated by the lecturers.
 
 
 ### **Logical View**
+VIEWER: End User
+Has to do with the functional requirements what the system provides in terms of service.
+
 The logical view of the BOE Support System is comprised of the User Interface. The User interface contains class objects for each of the students stored in the database. It also contains class objects for each user.
+
+** Class Diagram**
+
+** Communication Diagram**
+
+** Sequence Diagram**
 
 
 
 ### **Process View**
+VIEWER: Integrators
+Non Functional Requirements: Scalability, performance, concurrency.
+ 
 User Registration: This process allows Users to create a profile, which gets stored in the database, allowing multiple users to access the system.
 
 System Access: This process gives users a view of students registered in the faculty, their courses, grades and outcomes.
@@ -65,19 +77,29 @@ System Access: This process gives users a view of students registered in the fac
 •	User Notes: The process allows for a user to add student specific notes to the system to aid making outcome decisions.
 ![](https://imgur.com/AnjTyA1.png)
 
-**Sequence/Communication/Activity Diagram**
+**UML Activity Diagram**
 ![]()
 
 
 ### **Implementation/Development View**
+VIEWERS: Programmers, Software Managers
+Hierarchy of components, software modules organisation, software management.
+System from programmers perspective.
+
 **UML Component Diagram**
+Describes system components
 ![]()
 
 
 
 ### **Deployment/Physical View**
+VIEWERS: System Engineers
+Non-functional requirements regarding underlying hardware Topology and communication
+System from an engineers point of view, software components and physical connection between them.
+
 **Desktop PC:**
 Lecturers use local PC’s which are connected to the WITS LAN to create profiles on the system.
+
 
 **WITS Server:**
 All registered lecturers have access to the server through the WITS LAN.
