@@ -53,11 +53,11 @@ Has to do with the functional requirements what the system provides in terms of 
 
 The logical view of the BOE Support System is comprised of the User Interface. The User interface contains class objects for each of the students stored in the database. It also contains class objects for each user.
 
-** Class Diagram**
+**Class Diagram**
+![](.png)
+![](https://imgur.com/GpHgyWE.png)
 
-** Communication Diagram**
 
-** Sequence Diagram**
 
 
 
