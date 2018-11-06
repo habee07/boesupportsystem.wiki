@@ -77,9 +77,12 @@ System Access: This process gives users a view of students registered in the fac
 •	User Notes: The process allows for a user to add student specific notes to the system to aid making outcome decisions.
 ![](https://imgur.com/AnjTyA1.png)
 
-**UML Activity Diagram**
-![]()
-
+**UML Activity Diagrams**
+![](https://imgur.com/d80hkLO.png)
+![](https://imgur.com/uMnAAQh.png)
+![](https://imgur.com/N5zeNqJ.png)
+![](https://imgur.com/shZMm2J.png)
+![](https://imgur.com/axc0Z3U.png)
 
 ### **Implementation/Development View**
 VIEWERS: Programmers, Software Managers
@@ -88,7 +91,7 @@ System from programmers perspective.
 
 **UML Component Diagram**
 Describes system components
-![]()
+![](https://imgur.com/rOXRFFP.png)
 
 
 
@@ -111,7 +114,7 @@ The database is used to store all our student and user information.
 **Vaadin Sessions**
 ![](https://imgur.com/AddGp5Q.png)
 **UML Deployment Diagram**
-![]()
+![](https://imgur.com/u8xW11f.png)
 
 
 
