@@ -114,7 +114,7 @@ The database is used to store all our student and user information.
 **Vaadin Sessions**
 ![](https://imgur.com/AddGp5Q.png)
 **UML Deployment Diagram**
-![](https://imgur.com/Y7AVhzd.png)
+![](https://imgur.com/I5OMpsC.png)
 
 
 
