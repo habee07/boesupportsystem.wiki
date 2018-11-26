@@ -83,6 +83,8 @@ System Access: This process gives users a view of students registered in the fac
 ![](https://imgur.com/clwx5IU.png)
 ![](https://imgur.com/P1N5Dx5.png)
 ![](https://imgur.com/ELV9r4j.png)
+![](https://imgur.com/nhJnRkN.png)
+![](https://imgur.com/zfnTISV.png)
 
 ### **Implementation/Development View**
 VIEWERS: Programmers, Software Managers
