@@ -91,7 +91,7 @@ System from programmers perspective.
 
 **UML Component Diagram**
 Describes system components
-![](https://imgur.com/rOXRFFP.png)
+![](https://imgur.com/3zjASre)
 
 
 
