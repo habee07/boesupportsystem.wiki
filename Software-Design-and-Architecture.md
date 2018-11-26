@@ -78,11 +78,11 @@ System Access: This process gives users a view of students registered in the fac
 ![](https://imgur.com/AnjTyA1.png)
 
 **UML Activity Diagrams**
-![](https://imgur.com/d80hkLO.png)
-![](https://imgur.com/uMnAAQh.png)
-![](https://imgur.com/N5zeNqJ.png)
-![](https://imgur.com/shZMm2J.png)
-![](https://imgur.com/axc0Z3U.png)
+![](https://imgur.com/KmeBlbm.png)
+![](https://imgur.com/FFQUbkv.png)
+![](https://imgur.com/clwx5IU.png)
+![](https://imgur.com/P1N5Dx5.png)
+![](https://imgur.com/ELV9r4j.png)
 
 ### **Implementation/Development View**
 VIEWERS: Programmers, Software Managers
