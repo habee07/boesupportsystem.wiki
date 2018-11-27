@@ -16,7 +16,9 @@ REQ 9. The system should display at most 50 students per page, and allow users t
 REQ 10. The system should allow users should be able to sync their interface with the Dean's when a live session is currently running. <br/>
 REQ 11. The system should allow users to log out of their profiles. <br/>
 REQ 12. All functionality must be available from local campus PCs. <br/>
+<br/>
 NON FUNCTIONAL REQUIREMENTS:<br/>
+<br/>
 REQ 13 : FUNCTIONALITY: The system should be able to perform all the necessary/important functions of a support system for the Board of Examiners without them needing to use other means or other systems to accomplish the tasks of this system. <br/>
 REQ 14 : USABILITY: The system should be very user-friendly allowing seemless flow in the running/using of the system. The UI needs to be evenly spaced out, not congested. The user should be able to find everything he needs to use. <br/>
 REQ 15 : RELIABILITY: The system needs to show accurate, correct data at all times and also keep confidentiality of the students information. <br/>
