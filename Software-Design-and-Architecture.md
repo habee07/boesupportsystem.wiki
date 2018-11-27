@@ -3,31 +3,31 @@ This document provides a comprehensive architectural overview of the WITS Board 
 
 This document elaborates the Use-Case view, logical view, process view and Deployment view.
 
-The Key requirements and system constraints of the BOE system:
+The Key requirements and system constraints of the BOE system: <br/>
 REQ 1. The system should allow user access by means of a log-in interface and prevent unauthorized access, which is ensured by user identification and password control. <br/>
-REQ 2. The system should allow users to have personalized profiles, which can be edited.
-REQ 3. The system should allow admin users to upload the files containing student details, courses and academic history. 
-REQ 4. The system should allow the dean to start a live session, and notify the other users about which student he is currently considering.
-REQ 5. After a user has logged in,the system should display a list of students, their previous and current courses and year outcomes for each year. This would include data which could not be processed due it not having the correct .csv format and is labelled as "bad data".
-REQ 6. The system should allow users to filter through students and highlight courses as they desire.
-REQ 7. The system should allow users to filter through "bad data".
-REQ 8. The system should display notes if a user requests it, and should allow users to add and update private and public notes for students.
-REQ 9. The system should display at most 50 students per page, and allow users to page through.
-REQ 10. The system should allow users should be able to sync their interface with the Dean's when a live session is currently running.
-REQ 11. The system should allow users to log out of their profiles.
-REQ 12. All functionality must be available from local campus PCs.
-NON FUNCTIONAL REQUIREMENTS:
-REQ 13 : FUNCTIONALITY: The system should be able to perform all the necessary/important functions of a support system for the Board of Examiners without them needing to use other means or other systems to accomplish the tasks of this system.
-REQ 14 : USABILITY: The system should be very user-friendly allowing seemless flow in the running/using of the system. The UI needs to be evenly spaced out, not congested. The user should be able to find everything he needs to use.
-REQ 15 : RELIABILITY: The system needs to show accurate, correct data at all times and also keep confidentiality of the students information.
-REQ 16 : PERFORMANCE: The system should handle/process requests relatively fast such that it provides no inconvenience to the user. The system needs to load the pages within a mere few seconds and be able to retrieve and update the data with relate ease.
-REQ 17 : SCALABILITY: The system should be scalable to allow multiple users to be able to use the system at the same time. The system should also be able to handle large volumes of student data without providing a significant time delay.
-REQ 18 : AGILITY: The system should be agile enough to incoperate different data from different faculties as well as handle incomplete or minimal student data.
-REQ 19 : DEPLOYMENT: The system should be easy to deploy to the wits server but does not require to be high up time as it will only be used after the examination period at the end of the year.
-REQ 20 : TESTABILITY: The system should be easily testable and complete all the relevant testing to ensure it is running appropriately without any major issues or problems as it is dealing with confidential important student data that can affect the outcome of a student.
-REQ 21 : DEVELOPMENT: The sytem should be able to be developed easily to allow updating or improving of the system and adding of new features.
-REQ 22 : SECURITY: The system needs to be safe from any outside intrusion or data hacking to keep the student's data/information safe and secure for only registered/approved users and the system needs to be on the Wits Internal network for reinforced security.
-REQ 23 : MAINTAINABILITY: The System needs to be easy to maintain without needing to make too many complicated changes and easy to improve on.
+REQ 2. The system should allow users to have personalized profiles, which can be edited. <br/>
+REQ 3. The system should allow admin users to upload the files containing student details, courses and academic history. <br/>
+REQ 4. The system should allow the dean to start a live session, and notify the other users about which student he is currently considering. <br/>
+REQ 5. After a user has logged in,the system should display a list of students, their previous and current courses and year outcomes for each year. This would include data which could not be processed due it not having the correct .csv format and is labelled as "bad data". <br/>
+REQ 6. The system should allow users to filter through students and highlight courses as they desire. <br/>
+REQ 7. The system should allow users to filter through "bad data". <br/>
+REQ 8. The system should display notes if a user requests it, and should allow users to add and update private and public notes for students. <br/>
+REQ 9. The system should display at most 50 students per page, and allow users to page through. <br/>
+REQ 10. The system should allow users should be able to sync their interface with the Dean's when a live session is currently running. <br/>
+REQ 11. The system should allow users to log out of their profiles. <br/>
+REQ 12. All functionality must be available from local campus PCs. <br/>
+NON FUNCTIONAL REQUIREMENTS:<br/>
+REQ 13 : FUNCTIONALITY: The system should be able to perform all the necessary/important functions of a support system for the Board of Examiners without them needing to use other means or other systems to accomplish the tasks of this system. <br/>
+REQ 14 : USABILITY: The system should be very user-friendly allowing seemless flow in the running/using of the system. The UI needs to be evenly spaced out, not congested. The user should be able to find everything he needs to use. <br/>
+REQ 15 : RELIABILITY: The system needs to show accurate, correct data at all times and also keep confidentiality of the students information. <br/>
+REQ 16 : PERFORMANCE: The system should handle/process requests relatively fast such that it provides no inconvenience to the user. The system needs to load the pages within a mere few seconds and be able to retrieve and update the data with relate ease. <br/>
+REQ 17 : SCALABILITY: The system should be scalable to allow multiple users to be able to use the system at the same time. The system should also be able to handle large volumes of student data without providing a significant time delay. <br/>
+REQ 18 : AGILITY: The system should be agile enough to incoperate different data from different faculties as well as handle incomplete or minimal student data. <br/>
+REQ 19 : DEPLOYMENT: The system should be easy to deploy to the wits server but does not require to be high up time as it will only be used after the examination period at the end of the year. <br/>
+REQ 20 : TESTABILITY: The system should be easily testable and complete all the relevant testing to ensure it is running appropriately without any major issues or problems as it is dealing with confidential important student data that can affect the outcome of a student. <br/>
+REQ 21 : DEVELOPMENT: The sytem should be able to be developed easily to allow updating or improving of the system and adding of new features. <br/>
+REQ 22 : SECURITY: The system needs to be safe from any outside intrusion or data hacking to keep the student's data/information safe and secure for only registered/approved users and the system needs to be on the Wits Internal network for reinforced security. <br/>
+REQ 23 : MAINTAINABILITY: The System needs to be easy to maintain without needing to make too many complicated changes and easy to improve on. <br/>
 Our system follows the _**three-tier architectural style**_: presentation tier, business tier, and data tier.
 
 •	Presentation Tier: used to format and present the information to the user. This is the UI.
