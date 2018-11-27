@@ -4,7 +4,7 @@ This document provides a comprehensive architectural overview of the WITS Board 
 This document elaborates the Use-Case view, logical view, process view and Deployment view.
 
 The Key requirements and system constraints of the BOE system:
-REQ 1. The system should allow user access by means of a log-in interface and prevent unauthorized access, which is ensured by user identification and password control.
+REQ 1. The system should allow user access by means of a log-in interface and prevent unauthorized access, which is ensured by user identification and password control. <br/>
 REQ 2. The system should allow users to have personalized profiles, which can be edited.
 REQ 3. The system should allow admin users to upload the files containing student details, courses and academic history. 
 REQ 4. The system should allow the dean to start a live session, and notify the other users about which student he is currently considering.
