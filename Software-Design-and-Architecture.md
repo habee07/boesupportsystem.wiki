@@ -35,11 +35,11 @@ REQ 23 : MAINTAINABILITY: The System needs to be easy to maintain without needin
 <br/>
 Use Cases:
 <br/>
-
-UC 1 : As a user , I want to be able to view all the lists of students and their corresponding courses, marks, outcomes, etc. because it is a more efficient way than looking through one huge pdf offline.
-UC 2 : As a user I should be able to add notes for each student so that I can make notes for students to remember what to say in the meeting.
+<br/>
+UC 1 : As a user , I want to be able to view all the lists of students and their corresponding courses, marks, outcomes, etc. because it is a more efficient way than looking through one huge pdf offline.<br/>
+UC 2 : As a user I should be able to add notes for each student so that I can make notes for students to remember what to say in the meeting. <br/>
 UC 3 : As a user, I would like to have a soft and hard filter by colours:
-i can filter by courses, outcomes, etc
+I can filter by courses, outcomes, etc
 highlighting or filtering so that I can look for specific students easily and efficiently, without needing to look through every single student  manually.
 UC 4 : A user should be able to filter students by specific criteria such as course name, code, outcome and mark and supp mark ranges. The user must be able to only view students that meet the filter criteria and those students that don't, mustnt be visible. This helps the user be able to see and deal with only the students that they want to look for without the hassle of going through all the students.
 UC 5 : As a user i want to be able to soft filter (highlight) certain students or search for specific criteria so I don't have to manually look through every student.
