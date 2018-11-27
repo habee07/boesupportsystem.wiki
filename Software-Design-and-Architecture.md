@@ -32,6 +32,18 @@ REQ 21 : DEVELOPMENT: The sytem should be able to be developed easily to allow u
 REQ 22 : SECURITY: The system needs to be safe from any outside intrusion or data hacking to keep the student's data/information safe and secure for only registered/approved users and the system needs to be on the Wits Internal network for reinforced security. <br/>
 REQ 23 : MAINTAINABILITY: The System needs to be easy to maintain without needing to make too many complicated changes and easy to improve on. <br/>
 <br/>
+<br/>
+Use Cases:
+<br/>
+UC 11. As an admin user i would like to be able to upload a csv file with student academic records to the database for all users to view on the dashboard. 
+UC 12. As a user, I should be able to view students in batches of pages instead of one full list of students for convenient viewing.
+UC 13. As a user i should be able to hard and soft filter simultaneously to view students relevant to my courses.
+UC 14. As a user, I would like to view the previous course history of each student and whether they have past course history, so that I may make decisions based on the students entire academic career.
+UC 15. As a user when i log in or change pages the data should load in swiftly to better the user experience.
+UC 16. As a special user/Dean, I should be able to start a live session and notify all other users in the session what student and page i am currently on so that when we hosting the board of Examiners meetings everyone knows which student we are discussing.
+UC 17. As a user, I should be able to have in my view at all times the menu layout, paging and session buttons so that I don't have to scroll all the way up to be able to access the buttons.
+UC 18. As a normal user, I should be notified when the Dean has started a live session, able to see which student and page hes on and be able to sync with him on the same student layout so that I am able to keep up with whichever current student the Dean is busy discussing.
+UC 19. As a user, I would like to see data which could not be processed due to incorrect format and I want to filter that data, so that no course data gets excluded when making decisions.
 Our system follows the _**three-tier architectural style**_: presentation tier, business tier, and data tier.
 
 •	Presentation Tier: used to format and present the information to the user. This is the UI.
