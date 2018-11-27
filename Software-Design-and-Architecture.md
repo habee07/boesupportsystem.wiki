@@ -35,6 +35,19 @@ REQ 23 : MAINTAINABILITY: The System needs to be easy to maintain without needin
 <br/>
 Use Cases:
 <br/>
+
+UC 1 : As a user , I want to be able to view all the lists of students and their corresponding courses, marks, outcomes, etc. because it is a more efficient way than looking through one huge pdf offline.
+UC 2 : As a user I should be able to add notes for each student so that I can make notes for students to remember what to say in the meeting.
+UC 3 : As a user, I would like to have a soft and hard filter by colours:
+i can filter by courses, outcomes, etc
+highlighting or filtering so that I can look for specific students easily and efficiently, without needing to look through every single student  manually.
+UC 4 : A user should be able to filter students by specific criteria such as course name, code, outcome and mark and supp mark ranges. The user must be able to only view students that meet the filter criteria and those students that don't, mustnt be visible. This helps the user be able to see and deal with only the students that they want to look for without the hassle of going through all the students.
+UC 5 : As a user i want to be able to soft filter (highlight) certain students or search for specific criteria so I don't have to manually look through every student.
+UC 6 : As a user, i should be able to create a new account to be added to the BOE system. This should allow me to login to my own session with my profile available to edit any information of mine. Users need their own logins to able to have their notes saved and retrieve previous notes update them etc. So the user can log into his account from anywhere in wits and view data to prepare for the meeting as well as being able to actually log in when the meeting takes place.
+UC 7 : As a user, I should be able to add notes per student. This should be one big area for each student to add 1 big note per student instead of multiple notes per student. This must be such because I would like the ability to add multiple points on one student so that I can note what to say in the meeting or just draft down quick points for further reference.
+UC 8 : As a user I should be able to apply multiple filters so that i can compare and have different criteria for specific students .
+UC 9 : As a user i should be able to add private and public notes as well as view public notes by all other users per student.
+UC 10 : As a user, I should be able to apply multiple highlighting criteria so that i can view students with similarities and see differences.
 UC 11. As an admin user i would like to be able to upload a csv file with student academic records to the database for all users to view on the dashboard. 
 UC 12. As a user, I should be able to view students in batches of pages instead of one full list of students for convenient viewing.
 UC 13. As a user i should be able to hard and soft filter simultaneously to view students relevant to my courses.
@@ -44,6 +57,13 @@ UC 16. As a special user/Dean, I should be able to start a live session and noti
 UC 17. As a user, I should be able to have in my view at all times the menu layout, paging and session buttons so that I don't have to scroll all the way up to be able to access the buttons.
 UC 18. As a normal user, I should be notified when the Dean has started a live session, able to see which student and page hes on and be able to sync with him on the same student layout so that I am able to keep up with whichever current student the Dean is busy discussing.
 UC 19. As a user, I would like to see data which could not be processed due to incorrect format and I want to filter that data, so that no course data gets excluded when making decisions.
+
+
+
+
+
+
+
 Our system follows the _**three-tier architectural style**_: presentation tier, business tier, and data tier.
 
 •	Presentation Tier: used to format and present the information to the user. This is the UI.
