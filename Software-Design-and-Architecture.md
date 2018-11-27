@@ -60,7 +60,10 @@ UC 18. As a normal user, I should be notified when the Dean has started a live s
 UC 19. As a user, I would like to see data which could not be processed due to incorrect format and I want to filter that data, so that no course data gets excluded when making decisions. <br/>
 <br/>
 <br/>
+![](https://imgur.com/onK1Zzm.png)
 
+<br/>
+<br/>
 Our system follows the _**three-tier architectural style**_: presentation tier, business tier, and data tier.
 
 •	Presentation Tier: used to format and present the information to the user. This is the UI.
