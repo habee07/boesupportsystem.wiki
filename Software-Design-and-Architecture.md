@@ -4,18 +4,18 @@ This document provides a comprehensive architectural overview of the WITS Board 
 This document elaborates the Use-Case view, logical view, process view and Deployment view.
 
 The Key requirements and system constraints of the BOE system:
-1. The system should allow user access by means of a log-in interface and prevent unauthorized access, which is ensured by user identification and password control.
-2. The system should allow users to have personalized profiles, which can be edited.
-3. The system should allow admin users to upload the files containing student details, courses and academic history. 
-4. The system should allow the dean to start a live session, and notify the other users about which student he is currently considering.
-5. After a user has logged in,the system should display a list of students, their previous and current courses and year outcomes for each year. This would include data which could not be processed due it not having the correct .csv format and is labelled as "bad data".
-6. The system should allow users to filter through students and highlight courses as they desire.
-7. The system should allow users to filter through "bad data".
-8. The system should display notes if a user requests it, and should allow users to add and update private and public notes for students.
-9. The system should display at most 50 students per page, and allow users to page through.
-10. The system should allow users should be able to sync their interface with the Dean's when a live session is currently running.
-11. The system should allow users to log out of their profiles.
-12. All functionality must be available from local campus PCs.
+REQ 1. The system should allow user access by means of a log-in interface and prevent unauthorized access, which is ensured by user identification and password control.
+REQ 2. The system should allow users to have personalized profiles, which can be edited.
+REQ 3. The system should allow admin users to upload the files containing student details, courses and academic history. 
+REQ 4. The system should allow the dean to start a live session, and notify the other users about which student he is currently considering.
+REQ 5. After a user has logged in,the system should display a list of students, their previous and current courses and year outcomes for each year. This would include data which could not be processed due it not having the correct .csv format and is labelled as "bad data".
+REQ 6. The system should allow users to filter through students and highlight courses as they desire.
+REQ 7. The system should allow users to filter through "bad data".
+REQ 8. The system should display notes if a user requests it, and should allow users to add and update private and public notes for students.
+REQ 9. The system should display at most 50 students per page, and allow users to page through.
+REQ 10. The system should allow users should be able to sync their interface with the Dean's when a live session is currently running.
+REQ 11. The system should allow users to log out of their profiles.
+REQ 12. All functionality must be available from local campus PCs.
 	
 Our system follows the _**three-tier architectural style**_: presentation tier, business tier, and data tier.
 
