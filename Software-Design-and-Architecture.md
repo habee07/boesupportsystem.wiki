@@ -30,6 +30,7 @@ REQ 20 : TESTABILITY: The system should be easily testable and complete all the 
 REQ 21 : DEVELOPMENT: The sytem should be able to be developed easily to allow updating or improving of the system and adding of new features. <br/>
 REQ 22 : SECURITY: The system needs to be safe from any outside intrusion or data hacking to keep the student's data/information safe and secure for only registered/approved users and the system needs to be on the Wits Internal network for reinforced security. <br/>
 REQ 23 : MAINTAINABILITY: The System needs to be easy to maintain without needing to make too many complicated changes and easy to improve on. <br/>
+<br/>
 Our system follows the _**three-tier architectural style**_: presentation tier, business tier, and data tier.
 
 •	Presentation Tier: used to format and present the information to the user. This is the UI.
